@@ -1,6 +1,6 @@
 describe("Initial Page Load Tests", () => {
   beforeEach(() => {
-    cy.visit("http://localhost:3000");
+    cy.visit("https://keerthikothakalva1729-me-fe-buildout-xdisplayname-ayr8fz5ef.vercel.app");
   });
 
   it("checks initial rendering of the page", () => {
@@ -15,7 +15,7 @@ describe("Initial Page Load Tests", () => {
 
 describe("Input Field Functionality Tests", () => {
   beforeEach(() => {
-    cy.visit("http://localhost:3000");
+    cy.visit("https://keerthikothakalva1729-me-fe-buildout-xdisplayname-ayr8fz5ef.vercel.app");
   });
 
   it("tests input fields functionality", () => {
@@ -29,7 +29,7 @@ describe("Input Field Functionality Tests", () => {
 
 describe("Form Submission Tests", () => {
   beforeEach(() => {
-    cy.visit("http://localhost:3000");
+    cy.visit("https://keerthikothakalva1729-me-fe-buildout-xdisplayname-ayr8fz5ef.vercel.app");
   });
 
   it("submits the form and displays the full name", () => {
@@ -56,7 +56,7 @@ describe("Form Submission Tests", () => {
 
 describe("Edge Case Tests", () => {
   beforeEach(() => {
-    cy.visit("http://localhost:3000");
+    cy.visit("https://keerthikothakalva1729-me-fe-buildout-xdisplayname-ayr8fz5ef.vercel.app");
   });
 
   it("submits the form with one field empty and does not display a full name", () => {
